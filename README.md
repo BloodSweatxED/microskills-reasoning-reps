@@ -10,11 +10,11 @@ This should be one app with multiple teaching faces, not 10 separate apps.
 
 The 10-card deck is the curriculum spine. Each card is a repeatable microskill session with one prompt, one learner output, one faculty probe, and one teaching pearl.
 
-## First Working Module
+## First Working Mode
 
-The first module is **Reasoning Reps**, a low-information differential whiteboard.
+The first working mode is **Live Room Demo Workspace**.
 
-Faculty cold open a session with a synthetic case. Learners submit anonymous differentials. The app shows aggregate reasoning patterns so the room can debrief the way clinicians actually think.
+Faculty choose one of the 10 microskills, select learner level, pick a synthetic case, and collect anonymous learner outputs. The app shows aggregate reasoning patterns so the room can debrief the way clinicians actually think.
 
 This is formative practice, not grading.
 
@@ -31,7 +31,7 @@ The same case can scale by learner level:
 
 Resident expansion can add unstable vitals, competing management constraints, consult decisions, admission level, reassessment, and handoff pressure.
 
-## App Sections
+## Current Live Room Sections
 
 ### Facilitator Mode
 
@@ -39,15 +39,16 @@ Faculty selects learner level and a synthetic chief complaint. The app reveals o
 
 ### Live Room Mode
 
-Learners submit anonymous responses. The v1 demo uses local browser state and rotating demo IDs. A pilot version should use QR/session-code entry with no names.
+Learners submit anonymous responses for the selected microskill. The v1 demo uses local browser state and rotating demo IDs. A pilot version should use QR/session-code entry with no names.
 
 ### Aggregate Assistant
 
 The assistant organizes group-level patterns:
 
 - diagnostic categories represented
-- can-miss diagnoses named
-- important missing danger categories
+- ambiguous clinical shorthand that needs faculty review
+- microskill-specific pattern evidence
+- faculty probe questions
 - one teaching pearl for debrief
 
 The assistant is not a grader. It does not evaluate individual students.
@@ -70,6 +71,8 @@ The v1 demo exports a session JSON. A pilot can add fidelity logs, session count
 8. First Three Exam Maneuvers
 9. Most Likely vs Most Dangerous
 10. Disposition Decision Drill
+
+All 10 cards are playable in the current live room demo. Each card has its own learner output fields, example anonymous responses, aggregate assistant language, faculty probes, and teaching pearl.
 
 ## Privacy And Compliance Defaults
 

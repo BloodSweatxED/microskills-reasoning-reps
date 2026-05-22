@@ -104,7 +104,7 @@ h2 {
 
 .workspace {
   display: grid;
-  grid-template-columns: 280px minmax(320px, 1fr) minmax(320px, 0.9fr);
+  grid-template-columns: 300px minmax(320px, 1fr) minmax(320px, 0.9fr);
   gap: 16px;
   padding: 18px clamp(16px, 4vw, 42px);
   align-items: start;
@@ -151,7 +151,13 @@ h2 {
   gap: 8px;
 }
 
-.level {
+.skill-list {
+  display: grid;
+  gap: 7px;
+}
+
+.level,
+.skill-tab {
   display: grid;
   gap: 2px;
   width: 100%;
@@ -163,14 +169,39 @@ h2 {
   text-align: left;
 }
 
+.skill-tab {
+  grid-template-columns: 28px 1fr;
+  align-items: center;
+  min-height: 42px;
+  padding: 8px 10px;
+}
+
+.skill-tab span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #e6ded0;
+  color: #4c4030;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
 .level span {
   color: #5d6a64;
   font-size: 0.86rem;
 }
 
-.level.active {
+.level.active,
+.skill-tab.active {
   border-color: #1d6f68;
   background: #e6f3ee;
+}
+
+.skill-tab.active span {
+  background: #1d6f68;
+  color: #fff;
 }
 
 select,
@@ -221,6 +252,13 @@ textarea {
   border-left: 4px solid #1d6f68;
   background: #eef6f2;
   border-radius: 6px;
+}
+
+.prompt-line {
+  margin-bottom: 12px;
+  color: #4f5d57;
+  line-height: 1.45;
+  font-weight: 720;
 }
 
 .case-frame p {
@@ -422,6 +460,8 @@ blockquote {
   border: 1px solid #d8d1c4;
   border-radius: 8px;
   background: #fffdf8;
+  color: #17201b;
+  text-align: left;
 }
 
 .skill-card span {
@@ -439,6 +479,11 @@ blockquote {
   margin: 0;
   color: #64706a;
   line-height: 1.45;
+}
+
+.skill-card.active {
+  border-color: #1d6f68;
+  background: #eaf5f1;
 }
 
 @media (max-width: 1100px) {
