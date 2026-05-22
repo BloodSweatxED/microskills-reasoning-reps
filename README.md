@@ -27,7 +27,7 @@ The same case can scale by learner level:
 | M1 | Chief complaint only | List plausible causes and include one life threat |
 | M2 | Chief complaint plus basic demographic | Group causes by system, mechanism, or acuity |
 | M3 | Demographic, symptoms, and medical history | Prioritize, justify, and name the danger diagnosis |
-| M4 | Full case frame with medications and known risk factors | Risk-stratify and commit to disposition logic |
+| M4 | Full case frame with medications and known risk factors | Risk-stratify and state what data would change the plan |
 
 Resident expansion can add unstable vitals, competing management constraints, consult decisions, admission level, reassessment, and handoff pressure.
 
@@ -70,7 +70,7 @@ The v1 demo exports a session JSON. A pilot can add fidelity logs, session count
 7. First Three Questions
 8. First Three Exam Maneuvers
 9. Most Likely vs Most Dangerous
-10. Disposition Decision Drill
+10. What Would Change Your Mind?
 
 All 10 cards are playable in the current live room demo. Each card has its own learner output fields, example anonymous responses, aggregate assistant language, faculty probes, and teaching pearl.
 
@@ -90,10 +90,12 @@ All 10 cards are playable in the current live room demo. Each card has its own l
 
 AI or SLM support should be framed as an aggregate assistant and research assistant.
 
+Quality rule: minimize AI slop. The app should prefer short, concrete, faculty-reviewable outputs over fluent generic summaries. Automated language should expose what it matched, what it did not understand, and what needs clinician review.
+
 Appropriate uses:
 
 - Cluster anonymous responses by organ system, mechanism, acuity, or reasoning pattern.
-- Identify can-miss diagnoses represented by the room.
+- Identify can't-miss diagnoses represented by the room.
 - Flag missing high-risk categories for faculty to probe.
 - Generate faculty-facing debrief summaries.
 - Help code aggregate data for education research after IRB approval.
